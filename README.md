@@ -29,4 +29,4 @@ Dosyayı sunucunuza yükledikten sonra şu komutları çalıştırmanız yeterli
 
 Bu proje ile Linux sistem kaynaklarının takibi, `awk` ile metin işleme (parsing), `ps` ile süreç yönetimi ve dinamik veri filtreleme pratikleri uygulanmıştır.
 
-[https://github.com/aziz-mevlana/server-performance-stats](https://roadmap.sh/projects/server-stats)
+[https://github.com/aziz-alim/server-performance-stats](https://roadmap.sh/projects/server-stats)
